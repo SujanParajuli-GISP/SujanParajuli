@@ -15,15 +15,16 @@ CHECKLIST FOR THIS PAGE:
 
 ## Journal Articles
 
-1. Pastick, N.J., Dahal, D., Wylie, B.K., **Parajuli, S.**, Boyte, S.P., & Wu, Z. (2020). "Characterizing land surface phenology and exotic annual grasses in dryland ecosystems using Landsat and Sentinel-2 data in harmony." *Remote Sensing*, 12(4), 725.
+1. Pastick, N.J., Dahal, D., Wylie, B.K., **Parajuli, S.**, Boyte, S.P., & Wu, Z. (2020). Characterizing land surface phenology and exotic annual grasses in dryland ecosystems using Landsat and Sentinel-2 data in harmony.  Remote Sensing, 12(4), 725. https://doi.org/10.3390/rs12040725
 
-2. Pastick, N.J., Wylie, B.K., Rigge, M.B., Dahal, D., Boyte, S.P., Jones, M.O., Allred, B.W., **Parjuli, S.**, Wu, Z. (2021). "Rapid monitoring of the abundance and spread of exotic annual grasses in the western United States using remote sensing and machine learning." *AGU Advances*, 2(2), e2020AV000298.
+2. Pastick, N.J., Wylie, B.K., Rigge, M.B., Dahal, D., Boyte, S.P., Jones, M.O., Allred, B.W., **Parajuli, S.**, Wu, Z. (2021). Rapid monitoring of the abundance and spread of exotic annual grasses in the western United States using remote sensing and machine learning. AGU Advances, 2(2), e2020AV000298. https://doi.org/10.1029/2020AV000298
 
-3. Dahal, D., Pastick, N.J., Boyte, S.P., **Parajuli, S.**, Oimoen, M.J., & Megard, L.J. (2022). "Multi-species inference of exotic annual and native perennial grasses in rangelands of the Western United States using harmonized Landsat and Sentinel-2 data." *Remote Sensing*, 14(4), 807.
+3. Dahal, D., Pastick, N.J., Boyte, S.P., **Parajuli, S.**, Oimoen, M.J., & Megard, L.J. (2022). Multi-species inference of exotic annual and native perennial grasses in rangelands of the Western United States using harmonized Landsat and Sentinel-2 data.  Remote Sensing, 14(4), 807. https://doi.org/10.3390/rs14040807
 
-4. Benedict, T.D., Boyte, S.P., Dahal, D., Shrestha, D., **Parajuli, S.**, & Megard, L.J. (2023). "Extracting exotic annual grass phenology and climate relations in western US rangeland ecoregions." *Biological Invasions*, 25(6), 2023–2041.
+4. Benedict, T.D., Boyte, S.P., Dahal, D., Shrestha, D., **Parajuli, S.**, & Megard, L.J. (2023).  Extracting exotic annual grass phenology and climate relations in western US rangeland ecoregions.  Biological Invasions, 25(6), 2023–2041. https://doi.org/10.1007/s10530-023-03021-7
 
-5. Dahal, K., Talchabhadel, R., Pradhan, P., **Parajuli, S.**, Shrestha, D., Chhetri, R., et al. (2025). "Nepal's carbon stock and biodiversity are under threat from climate exacerbated forest fires." *Information Geography*, 1(1), 100003.
+5. Dahal, K., Talchabhadel, R., Pradhan, P.,**Parajuli, S.**, Shrestha, D., Chhetri, R., et al. (2025).  Nepal's carbon stock and biodiversity are under threat from climate exacerbated forest fires.  Information Geography, 1(1), 100003. https://doi.org/10.1016/j.infgeo.2025.100003
+
 
 ---
 
@@ -53,29 +54,27 @@ CHECKLIST FOR THIS PAGE:
 
 ## Reports & Technical Documents
 
-- **Parajuli, S.**, Wylie, B.K., Pastick, N.J., & Dahal, D. (2021). *Weekly cloud-free Harmonized Landsat Sentinel-2 (HLS) Normalized Difference Vegetation Index (NDVI) data for western United States (2016–2019)*. U.S. Geological Survey Data Release.
+- **Parajuli, S.**, Wylie, B.K., Pastick, N.J., & Dahal, D. (2021). Weekly cloud-free Harmonized Landsat Sentinel-2 (HLS) Normalized Difference Vegetation Index (NDVI) data for western United States (2016–2019). U.S. Geological Survey Data Release. https://doi.org/10.5066/P9KKPT07
 
-- Dahal, D., Wylie, B.K., **Parajuli, S.**, & Pastick, N.J. (2020). *Fractional estimates of invasive annual grass cover in dryland ecosystems of western United States (2016–2018)*. U.S. Geological Survey Data Release.
+- Dahal, D., Wylie, B.K., **Parajuli, S.**, & Pastick, N.J. (2020). Fractional estimates of invasive annual grass cover in dryland ecosystems of western United States (2016–2018). U.S. Geological Survey Data Release. https://doi.org/10.5066/P9537QG9
 
-- Dahal, D., **Parajuli, S.**, Pastick, N.J., Boyte, S.P., Oimoen, M., & Megard, L.J. (2021). *Fractional estimates of multiple exotic annual grass (EAG) species and Sandberg bluegrass in the Sagebrush Biome, USA, 2016–2020*. U.S. Geological Survey Data Release.
+- Dahal, D., **Parajuli, S.**, Pastick, N.J., Boyte, S.P., Oimoen, M., & Megard, L.J. (2021). Fractional estimates of multiple exotic annual grass (EAG) species and Sandberg bluegrass in the Sagebrush Biome, USA, 2016–2020. U.S. Geological Survey Data Release. https://doi.org/10.5066/P9GC5JVG
 
-- Dahal, D., Pastick, N.J., Boyte, S.P., **Parajuli, S.**, & Oimoen, M. (2021). *Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, May 2021*. U.S. Geological Survey Data Release.
+- Dahal, D., Pastick, N.J., Boyte, S.P.,**Parajuli, S.**, & Oimoen, M. (2021). Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, May 2021. U.S. Geological Survey Data Release. https://doi.org/10.5066/P9AVGRH8
 
-- Dahal, D., Pastick, N.J., Boyte, S.P., **Parajuli, S.**, & Oimoen, M. (2022). *Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, July 2021 (ver. 2.0)*. U.S. Geological Survey Data Release.
+- Dahal, D., Pastick, N.J., Boyte, S.P., **Parajuli, S.**, & Oimoen, M. (2022). Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, July 2021 (ver. 2.0). U.S. Geological Survey Data Release. https://doi.org/10.5066/P9FG6X9Q
 
-- Dahal, D., Boyte, S.P., **Parajuli, S.**, Pastick, N.J., Shrestha, D., & Oimoen, M. (2022). *Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, 2022 (ver. 6.0)*. U.S. Geological Survey Data Release.
+- Dahal, D., Boyte, S.P., **Parajuli, S.**, Pastick, N.J., Shrestha, D., & Oimoen, M. (2022). Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, 2022 (ver. 6.0). U.S. Geological Survey Data Release. https://doi.org/10.5066/P9FVYOGD
 
-- Benedict, T.D., Boyte, S.P., Dahal, D., Shrestha, D., **Parajuli, S.**, & Megard, L.J. (2022). *Exotic annual grass (EAG) phenology estimates in the western U.S. rangelands based on 30-m HLS NDVI: 2017–2021*. U.S. Geological Survey Data Release.
+- Benedict, T.D., Boyte, S.P., Dahal, D., Shrestha, D., **Parajuli, S.**, & Megard, L.J. (2022). Exotic annual grass (EAG) phenology estimates in the western U.S. rangelands based on 30-m HLS NDVI: 2017–2021. U.S. Geological Survey Data Release. https://doi.org/10.5066/P93M8TEK
 
-- Benedict, T.D., Boyte, S., Dahal, D., Shrestha, D., **Parajuli, S.**, & Megard, L.J. (2022). *Exotic annual grass (EAG) phenology estimates for western US rangelands based on 30-m HLS NDVI (ver. 4.0)*. U.S. Geological Survey Data Release.
+- Dahal, D., Boyte, S.P., **Parajuli, S.**, Pastick, N.J., Megard, L., Postma, K., et al. (2023). Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, 2023. U.S. Geological Survey Data Release. https://doi.org/10.5066/P9351ZTZ
 
-- Dahal, D., Boyte, S.P., **Parajuli, S.**, Pastick, N.J., Megard, L., Postma, K., et al. (2023). *Early estimates of exotic annual grass (EAG) in the Sagebrush Biome, USA, 2023*. U.S. Geological Survey Data Release.
+- Pastick, N.J., Wylie, B.K., Rigge, M.B., Dahal, D., Boyte, S.P., Jones, M.O., Allred, B.W., **Parajuli, S.**, Wu, Z. (2021). Historic and future trends in exotic annual grass (%) cover in the western US (1985–2019 and 2025–2040). U.S. Geological Survey Data Release. https://doi.org/10.5066/P9Z85VET
 
-- Pastick, N.J., Wylie, B.K., Rigge, M.B., Dahal, D., Boyte, S.P., Jones, M.O., Allred, B.W., **Parjuli, S.**, Wu, Z. (2021). *Historic and future trends in exotic annual grass (%) cover in the western US (1985–2019 and 2025–2040)*. U.S. Geological Survey Data Release.
+- Pastick, N.J., Wylie, B.K., Rigge, M.B., Dahal, D., Boyte, S.P., Jones, M.O., Allred, B.W.,**Parajuli, S.**, Wu, Z. (2021). Modelled long-term wildfire occurrence probabilities in sagebrush-dominated ecosystems in the western US (1985–2019). U.S. Geological Survey Data Release. https://doi.org/10.5066/P9ZN7BN8
 
-- Pastick, N.J., Wylie, B.K., Rigge, M.B., Dahal, D., Boyte, S.P., Jones, M.O., Allred, B.W.,**Parjuli, S.**, Wu, Z. (2021). *Modelled long-term wildfire occurrence probabilities in sagebrush-dominated ecosystems in the western US (1985–2019)*. U.S. Geological Survey Data Release.
-
-- Dahal, K., Talchabhadel, R., Pradhan, P., **Parajuli, S.**, Shrestha, D., Chhetri, R., et al. (2025). *Nepal's forest fire susceptibility, carbon stock, and biodiversity at risk*. Potsdam Institute for Climate Impact Research.
+- Dahal, K., Talchabhadel, R., Pradhan, P., **Parajuli, S.**, Shrestha, D., Chhetri, R., et al. (2025). Nepal's forest fire susceptibility, carbon stock, and biodiversity at risk. Potsdam Institute for Climate Impact Research. https://research.rug.nl/en/publications/nepals-carbon-stock-and-biodiversity-are-under-threat-from-climat/
 
 ---
 

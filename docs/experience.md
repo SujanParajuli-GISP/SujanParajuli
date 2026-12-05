@@ -19,8 +19,20 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="timeline-entry" markdown>
 
+### Senior Geospatial Analyst — Ocean Associates Inc. (contractor to NOAA NMFS)
+*December 2026 – Present | USA*
+
+- Conducted advanced 3D spatial analysis and geospatial modeling to measure and predict impacts of human activity and climate change on protected marine species.
+- Integrated complex data sources — GPS records, shapefiles, field measurements, and geophysical data — into centralized GIS platforms for seamless access and analysis.
+- Built analytical workflows in R and SQL to identify spatial trends and anomalies; produced technical reports and visual dashboards for internal NOAA use and public audiences.
+
+</div>
+
+
+<div class="timeline-entry" markdown>
+
 ### GIS Consultant — Arizona Department of Environmental Quality (AZDEQ)
-*March 2025 – June 2026 | Arizona, USA*
+*March 2025 – December 2026 | Arizona, USA*
 
 - Developed deployable web mapping applications with ArcGIS Enterprise and Python to support environmental data analysis and business decisions.
 - Designed and deployed a Survey123-based data collection tool for recruiting and managing agency volunteers; supported PFAS sampling data management for environmental monitoring.
