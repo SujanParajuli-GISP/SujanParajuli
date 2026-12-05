@@ -82,6 +82,7 @@ nav:
   - Projects:
     - "All Projects": projects/index.md
     - "Nepal Hydro-Climatic Risk Atlas": projects/risk-atlas.md
+    - "Geospatial Applicant Screener": projects/applicant-screener.md
     - "100 Remote Sensing Applications": projects/rs-100-applications.md
     - "Geodatabase Management Course": projects/geodatabase-course.md
     - "GIS Project Examples & Tutorials": projects/gis-modelbuilder-python.md

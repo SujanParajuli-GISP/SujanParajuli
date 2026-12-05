@@ -33,6 +33,18 @@ Flood and groundwater risk mapping for Nepal with Earth Engine, Random Forests a
 <div class="project-card" markdown>
 ![](../assets/images/placeholder-project.png)
 
+**[Geospatial Applicant Screener](applicant-screener.md)**
+
+Screens resumes for any geospatial role against the job's own requirements — 18 role presets, 25 skill areas, explainable scores, privacy-first redaction. Live Streamlit app.
+
+`Python` `Streamlit` `NLP` `Claude API` · **Public**
+
+[View Project →](applicant-screener.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![](../assets/images/placeholder-project.png)
+
 **[GEE-O-Spatial Company Website](gee-o-spatial.md)**
 
 Website for a geospatial consulting, training and SaaS company, deployed with GitHub Actions.
