@@ -31,7 +31,7 @@ Flood and groundwater risk mapping for Nepal with Earth Engine, Random Forests a
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![Geospatial Applicant Screener landing page](../assets/images/applicant-screener.png)
 
 **[Geospatial Applicant Screener](applicant-screener.md)**
 
@@ -43,7 +43,7 @@ Screens resumes for any geospatial role against the job's own requirements — 1
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![GEE-O-Spatial Solutions website](../assets/images/geospatial-company.png)
 
 **[GEE-O-Spatial Company Website](gee-o-spatial.md)**
 
@@ -61,7 +61,7 @@ Website for a geospatial consulting, training and SaaS company, deployed with Gi
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![100 remote sensing applications across 22 areas](../assets/images/rs-100-applications.png)
 
 **[100 Remote Sensing Applications](rs-100-applications.md)**
 
@@ -73,7 +73,7 @@ One working, spec-driven application for each of 100 remote sensing use cases. O
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![PostGIS nearest-neighbour query on NYC subway stations](../assets/images/geodatabase-course.png)
 
 **[Geodatabase Management for Backend GIS Developers](geodatabase-course.md)**
 
@@ -85,7 +85,7 @@ A code-first PostgreSQL/PostGIS course — 13 Colab notebooks and a FastAPI caps
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![Habitat suitability over the Black Hills](../assets/images/gis-modelbuilder-python.jpg)
 
 **[GIS Project Examples & Tutorials](gis-modelbuilder-python.md)**
 
@@ -97,7 +97,7 @@ Open-source Python recreations of ArcGIS ModelBuilder labs: suitability, fuzzy o
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![Sentinel-2 true colour image of the Kathmandu Valley](../assets/images/rs-gis-course.jpg)
 
 **[Remote Sensing with Python — Three-Course Program](rs-gis-course.md)**
 
@@ -128,7 +128,7 @@ Open-data, no-API-key notebook that builds a state-shaped DEM and hillshade from
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-notebook.png)
+![Python geospatial libraries collage](../assets/images/ex02-geospatial-libraries.png)
 
 **[A Tour of the Python Geospatial Stack](Module_1_Ex02_Geospatial_Libraries.ipynb)**
 
@@ -154,7 +154,7 @@ Reproject, clip and analyse a DEM, derive slope, aspect and hillshade, and compu
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-notebook.png)
+![North Dakota census tract choropleth](../assets/images/ex04-vector-processing.png)
 
 **[Vector Processing with GeoPandas](Module_1_Ex04_Vector_Processing.ipynb)**
 
@@ -167,7 +167,7 @@ Read, filter, reproject, measure, map, dissolve and join North Dakota census dat
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-notebook.png)
+![North Dakota roads and OSRM routes](../assets/images/ex05-folium-maps.png)
 
 **[Interactive Web Maps with Folium](Module_1_Ex05_Folium_Interactive_Maps.ipynb)**
 

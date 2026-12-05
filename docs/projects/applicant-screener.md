@@ -7,6 +7,8 @@ hide:
 
 *Screen hundreds of applications for any geospatial role against the job's own requirements — with evidence for every score.*
 
+![Geospatial Applicant Screener landing page](../assets/images/applicant-screener.png)
+
 [:material-open-in-new: Live app](https://geospatial-applicant-screener.streamlit.app/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: Source code](https://github.com/SujanParajuli-GISP/geospatial-applicant-screener){ .md-button }
 

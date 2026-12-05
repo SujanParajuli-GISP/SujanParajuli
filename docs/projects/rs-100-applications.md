@@ -7,6 +7,8 @@ hide:
 
 *A code-first tutorial series: one working application for each of 100 remote sensing use cases.*
 
+![100 remote sensing applications across 22 areas](../assets/images/rs-100-applications.png)
+
 `Python` `PostGIS` `FastAPI` `Docker` `Jupyter` `Google Colab`
 
 !!! info "Overview only"

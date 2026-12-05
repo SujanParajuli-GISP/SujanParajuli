@@ -7,6 +7,8 @@ hide:
 
 *Open-source Python recreations of ArcGIS ModelBuilder labs.*
 
+![Habitat suitability over the Black Hills](../assets/images/gis-modelbuilder-python.jpg)
+
 `Python` `GeoPandas` `Rasterio` `Folium` `Jupyter` `Google Colab`
 
 ## Overview

@@ -7,6 +7,8 @@ hide:
 
 *An open, self-paced curriculum from Python fundamentals to cloud-native remote sensing and machine learning.*
 
+![Sentinel-2 true colour image of the Kathmandu Valley](../assets/images/rs-gis-course.jpg)
+
 `Python` `Google Earth Engine` `Jupyter` `MkDocs` `Machine learning` `Google Colab`
 
 ## Overview

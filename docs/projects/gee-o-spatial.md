@@ -7,6 +7,8 @@ hide:
 
 *A website for a geospatial consulting, training and SaaS company.*
 
+![GEE-O-Spatial Solutions website](../assets/images/geospatial-company.png)
+
 [:material-open-in-new: Live website](https://sujanparajuli-gisp.github.io/GEE-O-Spatial/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: Source code](https://github.com/SujanParajuli-GISP/GEE-O-Spatial){ .md-button }
 

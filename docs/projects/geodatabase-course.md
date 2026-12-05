@@ -7,6 +7,8 @@ hide:
 
 *A code-first PostgreSQL / PostGIS course, rebuilt from scratch as runnable notebooks.*
 
+![PostGIS nearest-neighbour query on NYC subway stations](../assets/images/geodatabase-course.png)
+
 `PostgreSQL` `PostGIS` `SQL` `FastAPI` `GeoAlchemy2` `Folium` `Google Colab`
 
 ## Overview
