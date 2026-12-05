@@ -55,6 +55,7 @@ markdown_extensions:
   - pymdownx.details  # Collapsible admonition blocks
   - pymdownx.superfences
   - tables
+  - pymdownx.magiclink  # Turns bare URLs (e.g. DOIs) into clickable links
   - pymdownx.emoji:   # Renders :material-icon: and :fontawesome-brands-icon: inline icons
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
