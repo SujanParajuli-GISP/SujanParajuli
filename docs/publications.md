@@ -48,7 +48,7 @@ CHECKLIST FOR THIS PAGE:
 
 ## Theses
 
-- **Parajuli, S.** (2018). *Noise Mapping of an Educational Environment: A Case Study of South Dakota State University*. South Dakota State University.
+- **Parajuli, S.** (2018). *Noise Mapping of an Educational Environment: A Case Study of South Dakota State University*. South Dakota State University. Electronic Theses and Dissertations. 2683. https://openprairie.sdstate.edu/etd/2683
 
 ---
 
